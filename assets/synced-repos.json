@@ -1,0 +1,142 @@
+[
+  {
+    "name": "embryo-core",
+    "private": true,
+    "description": "Embryo Core Engine: Domain-agnostic Cognitive-to-Execution Translation Engine (CatterFly Analytics)",
+    "language": "TypeScript",
+    "homepage": "",
+    "html_url": "https://github.com/Olumidenana/embryo-core",
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-13"
+  },
+  {
+    "name": "joie-cakes-and-more",
+    "private": false,
+    "description": "",
+    "language": "JavaScript",
+    "homepage": "https://joie-cakes-and-more.vercel.app",
+    "html_url": "https://github.com/Olumidenana/joie-cakes-and-more",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-14"
+  },
+  {
+    "name": "mahro-empire",
+    "private": false,
+    "description": "",
+    "language": "JavaScript",
+    "homepage": "https://mahro-empire.vercel.app",
+    "html_url": "https://github.com/Olumidenana/mahro-empire",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-14"
+  },
+  {
+    "name": "voxcad",
+    "private": false,
+    "description": "",
+    "language": "JavaScript",
+    "homepage": "https://voxcad.vercel.app",
+    "html_url": "https://github.com/Olumidenana/voxcad",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-14"
+  },
+  {
+    "name": "aeon-telemetry",
+    "private": true,
+    "description": "",
+    "language": "HTML",
+    "homepage": "https://aeon-telemetry.vercel.app",
+    "html_url": "https://github.com/Olumidenana/aeon-telemetry",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-11"
+  },
+  {
+    "name": "solvify-socratic-verifier",
+    "private": false,
+    "description": "",
+    "language": "JavaScript",
+    "homepage": "",
+    "html_url": "https://github.com/Olumidenana/solvify-socratic-verifier",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-11"
+  },
+  {
+    "name": "chopos",
+    "private": true,
+    "description": "High-performance Food Delivery & Merchant Operating System for Nigerian food vendors with zero-effort inventory, automated logistics relay, and instant Paystack settlements.",
+    "language": "TypeScript",
+    "homepage": "https://chowdeck-competitor-saas.vercel.app",
+    "html_url": "https://github.com/Olumidenana/chopos",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-10"
+  },
+  {
+    "name": "ict-flux-desk",
+    "private": false,
+    "description": "",
+    "language": "Python",
+    "homepage": "https://ict-flux-desk.vercel.app",
+    "html_url": "https://github.com/Olumidenana/ict-flux-desk",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-10"
+  },
+  {
+    "name": "lean-sentinel",
+    "private": false,
+    "description": "Autonomous AI Agent Supervisor & Anti-Hallucination Guardrails for QuantConnect LEAN",
+    "language": "Python",
+    "homepage": "https://lean-sentinel.vercel.app",
+    "html_url": "https://github.com/Olumidenana/lean-sentinel",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-10"
+  },
+  {
+    "name": "autocontentment-luxury-3d",
+    "private": false,
+    "description": "",
+    "language": "JavaScript",
+    "homepage": "",
+    "html_url": "https://github.com/Olumidenana/autocontentment-luxury-3d",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-08"
+  },
+  {
+    "name": "ict-trader",
+    "private": true,
+    "description": "",
+    "language": "Python",
+    "homepage": "https://ict-trader.vercel.app",
+    "html_url": "https://github.com/Olumidenana/ict-trader",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-07"
+  },
+  {
+    "name": "gods-eye",
+    "private": true,
+    "description": "",
+    "language": "Python",
+    "homepage": "https://frontend-olu12.vercel.app",
+    "html_url": "https://github.com/Olumidenana/gods-eye",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-04"
+  },
+  {
+    "name": "gods-eye-core",
+    "private": true,
+    "description": "",
+    "language": "HTML",
+    "homepage": "https://gods-eye-core.vercel.app",
+    "html_url": "https://github.com/Olumidenana/gods-eye-core",
+    "stargazers_count": 0,
+    "pushed_at": "2026-10-28"
+  },
+  {
+    "name": "gods-eye-v3",
+    "private": true,
+    "description": "",
+    "language": "HTML",
+    "homepage": "https://gods-eye-v3.vercel.app",
+    "html_url": "https://github.com/Olumidenana/gods-eye-v3",
+    "stargazers_count": 0,
+    "pushed_at": "2026-10-28"
+  }
+]

@@ -5,7 +5,8 @@
   "main": "index.html",
   "scripts": {
     "start": "npx serve -l 3000 .",
-    "dev": "npx serve -l 3000 ."
+    "dev": "npx serve -l 3000 .",
+    "sync": "node scripts/auto_sync_portfolio.mjs"
   },
   "keywords": [
     "portfolio",
